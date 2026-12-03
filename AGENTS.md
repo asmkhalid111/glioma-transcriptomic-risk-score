@@ -1,5 +1,7 @@
 # AGENTS.md — Agent Operating Manual & Epistemic Guidelines
 
+> **Phase II submission update.** Begin with [CURRENT_STATE.md](CURRENT_STATE.md) and the [Phase II notebook guide](docs/phase-ii-reproduction.md). The status assumptions and pending gates below record the original planning baseline. They apply when interpreting historical work or planning new research. The uploaded Phase II run is documented in the notebook guide, with the extent of verification labeled in the current state.
+
 This document governs the behavior, epistemic discipline, and operational boundaries of all AI agents and human contributors interacting with the **FYDP Glioma RNA-seq Research Repository**.
 
 ---
@@ -95,7 +97,7 @@ All prospective modeling must report:
 When external AI models (via T3 Chat, Claude, ChatGPT, Gemini, etc.) are consulted:
 1. **Advisory Role Only:** External AI models provide independent advisory opinions, intellectual stress-testing, and peer critiques. They possess **zero authority** to approve hypotheses, finalize methodology, or modify canonical repository records.
 2. **Model Agreement is Not Proof:** Multiple AI models agreeing on a point does not constitute scientific evidence. Models may share common training-data heuristics or literature biases.
-3. **Canonical Authority:** The GitHub repository `glioma-fyp-research-hub` is the sole source of truth. Models must review materials grounded in [AI_CONTEXT_PACK.md](AI_CONTEXT_PACK.md) pinned to a specific Git commit SHA.
+3. **Canonical Authority:** The GitHub repository `glioma-transcriptomic-risk-score` is the sole source of truth. Models must review materials grounded in [AI_CONTEXT_PACK.md](AI_CONTEXT_PACK.md) pinned to a specific Git commit SHA.
 4. **No Silent Revisions:** Recommendations originating from AI reviews must be documented in [docs/ai_reviews/syntheses/](docs/ai_reviews/syntheses/) and formally submitted to the research supervisor before any change is made to canonical files.
 5. **Review Preservation:** All raw external model responses must be preserved in [docs/ai_reviews/incoming/](docs/ai_reviews/incoming/) and archived using [docs/templates/AI_REVIEW_RECORD_TEMPLATE.md](docs/templates/AI_REVIEW_RECORD_TEMPLATE.md).
 6. **Context Pack Maintenance:** [AI_CONTEXT_PACK.md](AI_CONTEXT_PACK.md) must be refreshed following the protocol in [docs/templates/CONTEXT_PACK_UPDATE_PROCEDURE.md](docs/templates/CONTEXT_PACK_UPDATE_PROCEDURE.md) whenever milestones or decisions change.

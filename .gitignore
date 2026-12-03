@@ -123,3 +123,13 @@ scratch/
 htmlcov/
 *.log
 
+
+# Local Phase II inputs and generated outputs
+/mmc2.xlsx
+/data/mmc2.xlsx
+/gdc_batches/
+/results*/
+/final_checkpoint/
+/figures_300dpi/
+*.npz
+*.npy
